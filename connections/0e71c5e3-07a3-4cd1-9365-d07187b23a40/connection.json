@@ -1,0 +1,24 @@
+{
+  "id": "0e71c5e3-07a3-4cd1-9365-d07187b23a40",
+  "display_name": "SQLServer_dest",
+  "name": "sqlserver_dest",
+  "connector": {
+    "name": "SQL Server",
+    "version": "latest"
+  },
+  "properties": {
+    "Server": "localhost",
+    "Database": "test",
+    "Password": "SECURE:/ltzAG8fhaPR8jGdzwL7EW8ciw2HIm0uloXMjrBRtdgBdMs3Vvt+vViN5plqsS5HAggPcmbABurSlyo=",
+    "Port": "1433",
+    "TrustServerCertificate": "True",
+    "User": "sa"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 0
+  }
+}

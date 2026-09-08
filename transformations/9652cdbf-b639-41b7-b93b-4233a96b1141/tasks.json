@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1017759822478708737,
+      "job_id": "9652cdbf-b639-41b7-b93b-4233a96b1141",
+      "query": "insert into table1 values(1,55)",
+      "is_active": true
+    }
+  ]
+}

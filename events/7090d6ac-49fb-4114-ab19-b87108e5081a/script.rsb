@@ -1,0 +1,3 @@
+/* Code here */
+<api:set attr="out:currenttimestamp" value="[null | now()]" />
+<api:push item="out" />

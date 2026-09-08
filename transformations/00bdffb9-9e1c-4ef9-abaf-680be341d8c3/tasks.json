@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1017759997569929217,
+      "job_id": "00bdffb9-9e1c-4ef9-abaf-680be341d8c3",
+      "query": "update newtable set age=43 where id=15;",
+      "is_active": true
+    }
+  ]
+}
