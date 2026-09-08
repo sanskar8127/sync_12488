@@ -17,7 +17,7 @@
   "properties": {
     "enable_parallel_processing": true,
     "worker_pool": 2,
-    "verbosity": 5,
+    "verbosity": 3,
     "destination_schema": "newtest_schema",
     "schema_strategy": "single",
     "kafka_default_topic": null,
