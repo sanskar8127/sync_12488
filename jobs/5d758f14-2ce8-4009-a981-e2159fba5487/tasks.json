@@ -3,7 +3,7 @@
     {
       "id": 1017763064705060864,
       "job_id": "5d758f14-2ce8-4009-a981-e2159fba5487",
-      "query": "REPLICATE [aisle] SELECT * FROM [db2].[aisle]",
+      "query": "REPLICATE [aisle] SELECT * FROM [db2].[aisyle]",
       "is_active": true
     }
   ]
