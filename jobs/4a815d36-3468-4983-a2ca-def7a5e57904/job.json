@@ -6,8 +6,8 @@
   "source_connector": "apiconn",
   "destination_connector": "mysqlconn",
   "schedule": {
-    "enabled": false,
-    "cron": ""
+    "enabled": true,
+    "cron": "*/10 * * * ?"
   },
   "alerts": {
     "send_email": false,

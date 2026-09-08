@@ -1,0 +1,22 @@
+{
+  "id": "d8e3f743-66d8-47f2-9133-8a1ee353f3ca",
+  "name": "trannsnew",
+  "pipeline_id": null,
+  "type": 4,
+  "destination_connector": "gbq",
+  "trigger": {
+    "type": "None"
+  },
+  "alerts": {
+    "send_email": false,
+    "email_to": "",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 2,
+    "command_timeout": 300
+  },
+  "labels": []
+}

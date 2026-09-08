@@ -1,0 +1,17 @@
+{
+  "id": "5e2db15e-5ac0-4066-a3dc-e063b6d21f40",
+  "name": "pipeline2",
+  "destination": "0e71c5e3-07a3-4cd1-9365-d07187b23a40",
+  "schedule": {
+    "enabled": false,
+    "cron": null
+  },
+  "properties": {},
+  "alerts": {
+    "send_email_notification": false,
+    "notify_email_subject": null,
+    "notify_email_to": null,
+    "email_error_only": false
+  },
+  "labels": []
+}

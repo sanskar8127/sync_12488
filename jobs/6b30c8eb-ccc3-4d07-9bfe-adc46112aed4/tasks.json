@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1017762253388255233,
+      "job_id": "6b30c8eb-ccc3-4d07-9bfe-adc46112aed4",
+      "query": "REPLICATE [Account] SELECT * FROM [sanskar].[Account]",
+      "is_active": true
+    }
+  ]
+}

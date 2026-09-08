@@ -1,0 +1,54 @@
+{
+  "id": "c6877343-4573-492e-b607-175f17b0fead",
+  "name": "newjob1",
+  "pipeline_id": null,
+  "type": 1,
+  "source_connector": "apiconn",
+  "destination_connector": "gbq",
+  "schedule": {
+    "enabled": true,
+    "cron": "00 12 * * ?"
+  },
+  "alerts": {
+    "send_email": false,
+    "email_to": "",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 5,
+    "destination_schema": "sanskar",
+    "schema_strategy": "",
+    "kafka_default_topic": null,
+    "automatic_job_retry": true
+  },
+  "replicate_options": {
+    "replicate_start_date": null,
+    "replicate_interval": 180,
+    "replicate_interval_unit": "days",
+    "snapshot_mode": "Incremental",
+    "snapshot_size": "1000000",
+    "skip_snapshot": "false",
+    "alter_schema": true,
+    "drop_table": false,
+    "truncate_table_data": true,
+    "table_name_prefix": "",
+    "table_name_suffix": "",
+    "continue_on_error": true,
+    "deletion_behavior": "HardDelete",
+    "insert_mode": "FilePerBatch",
+    "auto_truncate_Strings": true,
+    "use_gmt_datetime": false,
+    "command_timeout": 300,
+    "kafka_topic_routing_mode": null,
+    "additional_options": "batchsize=100000"
+  },
+  "events": {
+    "pre_job": null,
+    "post_job": null
+  },
+  "labels": [
+    "label1"
+  ]
+}

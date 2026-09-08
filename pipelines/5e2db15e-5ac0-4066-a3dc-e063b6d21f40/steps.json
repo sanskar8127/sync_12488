@@ -1,0 +1,26 @@
+{
+  "steps": [
+    {
+      "id": "feb6f86b-f42c-4be1-a0e1-101a780014ba",
+      "pipeline_id": "5e2db15e-5ac0-4066-a3dc-e063b6d21f40",
+      "step_type": 1,
+      "entity_id": "6a80dd41-894a-4d6b-a010-cd10a8fe813a",
+      "previous_steps": [],
+      "next_steps": [
+        "b7492f51-e2b2-4e15-b313-dce75e85d0c6"
+      ],
+      "conditions": {}
+    },
+    {
+      "id": "b7492f51-e2b2-4e15-b313-dce75e85d0c6",
+      "pipeline_id": "5e2db15e-5ac0-4066-a3dc-e063b6d21f40",
+      "step_type": 3,
+      "entity_id": "0bd51fd8-01d2-4fac-ba69-f5f1289b5202",
+      "previous_steps": [
+        "feb6f86b-f42c-4be1-a0e1-101a780014ba"
+      ],
+      "next_steps": [],
+      "conditions": {}
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1017763260918796288,
+      "job_id": "2209699f-4fbb-4e26-bfab-00f66d2a644b",
+      "query": "REPLICATE [newtest_table]",
+      "is_active": true
+    }
+  ]
+}

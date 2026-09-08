@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": 1017762669500960768,
+      "job_id": "6a80dd41-894a-4d6b-a010-cd10a8fe813a",
+      "query": "REPLICATE [adr2] SELECT * FROM [CamTest].[adr2]",
+      "is_active": true
+    },
+    {
+      "id": 1017762669500960769,
+      "job_id": "6a80dd41-894a-4d6b-a010-cd10a8fe813a",
+      "query": "REPLICATE [Class] SELECT * FROM [CamTest].[Class]",
+      "is_active": true
+    }
+  ]
+}
